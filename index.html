@@ -1,0 +1,182 @@
+<html>
+<head>
+<title>qwaserbar YouTube Channel Archive</title>
+
+<style>
+/*main thing*/
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+body {
+background: rgb(0,0,0);
+}
+
+h1 {
+font-family: Google Sans;
+color: rgb(255, 255, 255);
+}
+
+h2 {
+font-family: Google Sans;
+color: rgb(255,255,255);
+}
+
+
+.channeldivcontainer {
+display: grid;
+grid-template-areas:
+"pfp channelname"
+"pfp channelat";
+grid-template-columns: 2fr 2fr;
+gap: 3px;
+background-color: rgb(55,55,55);
+padding: 10px;
+height: 15em;
+width: 35em;
+border-radius: 5px;
+}
+
+.channeldivcontainer:hover {
+cursor: pointer;
+}
+
+.channeldivcontainer div.channelname {
+grid-area: channelname;
+text-align: right;
+font-family: Google Sans;
+font-size: 2.5em;
+font-weight: bold;
+color: rgb(255,255,255);
+}
+
+.channeldivcontainer div.channelat {
+grid-area: channelat;
+text-align: right;
+font-family: Google Sans;
+font-size: 1.5em;
+font-weight: bold;
+color: rgb(175,175,175);
+}
+
+.channeldivcontainer div.channelpfp {
+grid-area: pfp;
+height: 160px; 
+width: 160px;
+background-image: url("aa-a01-10221-channel-pfp.jpg");
+background-repeat: no-repeat;
+margin: auto;
+clip-path: circle(50% at 50% 50%);
+}
+
+.pretentiouschannelcontainer {
+display: grid;
+grid-template-areas:
+"pfp channelname"
+"pfp channelat";
+grid-template-columns: 2fr 2fr;
+gap: 3px;
+background-color: rgb(55,55,55);
+padding: 10px;
+height: 15em;
+width: 35em;
+border-radius: 5px;
+}
+
+.pretentiouschannelcontainer:hover {
+cursor: pointer;
+}
+
+.pretentiouschannelcontainer .pretentiouschannelname {
+grid-area: channelname;
+text-align: right;
+font-family: Google Sans;
+font-size: 2.5em;
+font-weight: bold;
+color: rgb(255,255,255);
+}
+
+.pretentiouschannelcontainer .pretentiouschanneat {
+grid-area: channelat;
+text-align: right;
+font-family: Google Sans;
+font-size: 1.5em;
+font-weight: bold;
+color: rgb(175,175,175);
+}
+
+.pretentiouschannelcontainer .pretentiouschannelpfp {
+grid-area: pfp;
+height: 160px; 
+width: 160px;
+background-image: url("pretentious-channel-profile-picture.jpg");
+background-repeat: no-repeat;
+margin: auto;
+clip-path: circle(50% at 50% 50%);
+}
+</style>
+
+<script>
+//channel redirects
+
+function aaachannel() {
+window.location.href="aa-a01-10221-channel.html"
+}
+
+function pretentiouschannel() {
+window.location.href="pretentious-channel.html"
+}
+
+</script>
+
+</head>
+<body>
+<br><br>
+<br><br>
+<center>
+<h1>Hello</h1>
+<br>
+<h2>This site was made to archive some Youtube channels and their contents for some reason...</h2>
+</center>
+<br><br>
+<br><br>
+<hr>
+<br><br>
+<center>
+<!-- aa.a01 10221 channel div-->
+<div class="channeldivcontainer" onclick="aaachannel()">
+
+<div class="channelname">
+aa.a01 10221
+</div>
+
+<div class="channelat">
+@aaa-kw8xs
+</div>
+
+<div class="channelpfp">
+</div>
+
+</div>
+<!-- end of aa.a01 10221 channel div -->
+<br><br>
+<br><br>
+<!-- pretentious channel div -->
+<div class="pretentiouschannelcontainer" onclick="pretentiouschannel()">
+
+<div class="pretentiouschannelname">
+Pretentious
+</div>
+
+<div class="pretentiouschanneat">
+@pretentious2892
+</div>
+
+<div class="pretentiouschannelpfp">
+</div>
+
+</div>
+<!-- end of pretentious channel div -->
+</center>
+<br><br>
+</body>
+</html>

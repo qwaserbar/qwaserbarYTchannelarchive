@@ -1,0 +1,301 @@
+<html>
+<head>
+
+<title>qwaserbar YouTube Channel Archive - Pretentious Channel</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+body {
+background-color: rgb(30, 30, 30);
+color: rgb(255, 255, 255);
+}
+
+/* Pretentious channel div*/
+
+.channeldivcontainer {
+display: grid;
+grid-template-areas:
+"pfp channelname"
+"pfp channelat";
+grid-template-columns: 2fr 2fr;
+gap: 3px;
+background-color: rgb(55,55,55);
+padding: 10px;
+height: 15em;
+border-radius: 5px;
+}
+
+.channeldivcontainer div.channelname {
+grid-area: channelname;
+text-align: right;
+font-family: Google Sans;
+font-size: 2.5em;
+font-weight: bold;
+color: rgb(255,255,255);
+}
+
+.channeldivcontainer div.channelat {
+grid-area: channelat;
+text-align: right;
+font-family: Google Sans;
+font-size: 1.5em;
+font-weight: bold;
+color: rgb(175,175,175);
+}
+
+.channeldivcontainer div.channelpfp {
+grid-area: pfp;
+height: 160px; 
+width: 160px;
+background-image: url("pretentious-channel-profile-picture.jpg");
+background-repeat: no-repeat;
+margin: auto;
+clip-path: circle(50% at 50% 50%);
+}
+
+summary {
+color: rgb(255, 255, 255);
+}
+
+details {
+color: rgb(255, 255, 255);
+}
+
+.channeldescriptioncontent {
+background-color: rgb(55, 55, 55);
+border-radius: 10px;
+
+padding: 10px;
+
+word-wrap: break-word;
+
+border-color: rgb(0, 0, 0);
+border-style: solid;
+
+width: 75em;
+
+}
+
+h1 {
+color: rgb(255, 255, 255);
+font-family: Google Sans;
+}
+
+/* video stuff */
+
+.videosgridstuff {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  gap: 15px;
+}
+
+.videocontainer {
+display: grid;
+grid-template-areas:
+"videotn videotn" /* thumbnail */
+"videotl videodt"; /* title and upload date */
+grid-template-columns: 2fr 2fr;
+grid-template-rows: 2fr 2fr;
+gap: 1px;
+
+height: 13em;
+width: 14em;
+
+background-color: transparent;
+
+border-style: solid;
+border-color: rgb(0, 0, 0);
+border-radius: 5px;
+
+cursor: pointer;
+}
+
+.videocontainer .videotndiv {
+grid-area: videotn;
+
+width: 14em;
+height: 9em;
+
+background-repeat: no-repeat; 
+background-size: 100% 100%;
+background-position: center; 
+
+margin: auto;
+}
+
+.videocontainer .videotldiv {
+grid-area: videotl;
+
+width: 5em;
+height: 5em;
+
+font-size: 0.9375em;
+
+text-align: left;
+
+padding: 1px;
+
+}
+
+.videocontainer .videodtdiv {
+grid-area: videodt;
+
+width: 8.4em;
+height: 1.75em;
+
+text-align: right;
+
+font-weight: bold;
+font-size: 0.84375em;
+
+color: rgb(175,175,175);
+
+position: relative;
+
+top: 2.55em;
+right: 1em;
+}
+
+</style>
+
+<script>
+// video stuff
+
+function vidone() {
+  window.location.assign('pretentious-video1.html')
+}
+
+function vidtwo() {
+  window.location.assign('pretentious-video2.html')
+}
+
+function vidthree() {
+  window.location.assign('pretentious-video3.html')
+}
+
+function vidfour() {
+  window.location.assign('pretentious-video4.html')
+}
+
+function vidfive() {
+  window.location.assign('pretentious-video5.html')
+}
+
+function vidsix() {
+  window.location.assign('pretentious-video6.html')
+}
+
+function vidseven() {
+  window.location.assign('pretentious-video7.html')
+}
+</script>
+
+</head>
+<body>
+<!-- start channel div-->
+<div class="channeldivcontainer">
+
+<div class="channelname">
+Pretentious
+</div>
+
+<div class="channelat">
+@pretentious2892
+</div>
+
+<div class="channelpfp">
+</div>
+
+</div>
+<!-- end of channel div -->
+<br>
+<!-- channel description stuff -->
+<details>
+<summary>Original Channel Description (Click on this)</summary>
+<div class="channeldescriptioncontent">
+<br>
+<b>Channel Description:</b>
+<br><br>
+(There is no channel description)
+<br><br>
+<br><br>
+<b>Channel Creation: January 28, 2018</b>
+<br><br>
+</div>
+</details>
+<!-- end of channel description stuff -->
+<br><br>
+<br><br>
+<br><br>
+<!-- pretentious videos div here -->
+<h1>Channel Videos (Listed in chronological order):</h1>
+<br><br>
+<br><br>
+
+<div class="videosgridstuff">
+
+<div class="videocontainer" onclick="vidone()">
+<div class="videotndiv" style="background-image: url(Pretentious-video1-Continue-thumbnail.jpg);"></div>
+<div class="videotldiv">Continue</div>
+<div class="videodtdiv">
+January 27, 2018
+</div>
+</div>
+
+<div class="videocontainer" onclick="vidtwo()">
+<div class="videotndiv" style="background-image: url(Pretentious-video2-Detection-thumbnail.jpg);"></div>
+<div class="videotldiv">Detection</div>
+<div class="videodtdiv">
+January 27, 2018
+</div>
+</div>
+
+<div class="videocontainer" onclick="vidthree()">
+<div class="videotndiv" style="background-image: url(Pretentious-video3-Searching-thumbnail.jpg);"></div>
+<div class="videotldiv">Searching</div>
+<div class="videodtdiv">
+January 27, 2018
+</div>
+</div>
+
+<div class="videocontainer" onclick="vidfour()">
+<div class="videotndiv" style="background-image: url(Pretentious-video4-Searching2-thumbnail.jpg);"></div>
+<div class="videotldiv">Searching2</div>
+<div class="videodtdiv">
+January 27, 2018
+</div>
+</div>
+
+<div class="videocontainer" onclick="vidfive()">
+<div class="videotndiv" style="background-image: url(Pretentious-video5-Intrusion-thumbnail.jpg);"></div>
+<div class="videotldiv">Intrusion</div>
+<div class="videodtdiv">
+January 27, 2018
+</div>
+</div>
+
+<div class="videocontainer" onclick="vidsix()">
+<div class="videotndiv" style="background-image: url(Pretentious-video6-Apprehension-thumbnail.jpg);"></div>
+<div class="videotldiv">Apprehension</div>
+<div class="videodtdiv">
+January 27, 2018
+</div>
+</div>
+
+<div class="videocontainer" onclick="vidseven()">
+<div class="videotndiv" style="background-image: url(Pretentious-video7-PerspectiveChange-thumbnail.jpg);"></div>
+<div class="videotldiv">Perspective Change</div>
+<div class="videodtdiv">
+January 27, 2018
+</div>
+</div>
+
+</div>
+
+<!-- aa.a01 10221 video div end -->
+<br><br>
+<br><br>
+</body>
+</html>
